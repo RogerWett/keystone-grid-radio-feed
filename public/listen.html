@@ -118,6 +118,41 @@
       -webkit-tap-highlight-color: transparent;
     }
     .big-play:active { filter: brightness(.92); }
+    .btn-row { display: flex; gap: 10px; margin: 0 0 12px; }
+    .btn-row .big-play { margin: 0; flex: 2; }
+    .big-watch {
+      flex: 1;
+      min-height: 64px;
+      border: 2px solid #d4a848;
+      border-radius: 14px;
+      background: transparent;
+      color: #d4a848;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .watch {
+      margin: 10px 0 0;
+      padding: 8px 16px;
+      border: 1px solid #d4a848;
+      border-radius: 999px;
+      background: transparent;
+      color: #d4a848;
+      font-size: .95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      margin: 0 0 12px;
+      border-radius: 12px;
+      background: #000;
+    }
+    video[hidden] { display: none; }
     audio {
       display: block;
       width: 100%;
@@ -151,8 +186,14 @@
       <p class="eyebrow">Latest episode</p>
       <h2>Sunday, Nov 29<span class="badge">Weekend Edition</span></h2>
       <p class="lead">The last few thousand outages from the Thanksgiving nor'easter are finally coming down. And tonight, another inch of rain rolls in. This is Keystone Grid Radio. It's the Weekend Edition for Sunday, November twenty-ninth. I'm Brian. I'm Max. Second cup already. And I'm Lena. Morning, guys. Enjoy the sunshine while it lasts. That sounds like a warning. Lena, what are we looking at?</p>
-      <p class="meta">10:04</p>
-      <button type="button" class="big-play" data-audio="ep-0" aria-label="Play Sunday, Nov 29">Play</button>
+      <p class="meta">10:04 · audio or video</p>
+      <div class="btn-row">
+        <button type="button" class="big-play" data-audio="ep-0" aria-label="Play Sunday, Nov 29">Play</button>
+        <button type="button" class="big-watch" data-video="vid-0" data-label="Watch" aria-label="Watch Sunday, Nov 29">Watch</button>
+      </div>
+      <video id="vid-0" controls preload="none" playsinline poster="/cover.jpg" hidden>
+        <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-11-29/keystone-grid-radio-weekend-2026-11-29.mp4" type="video/mp4">
+      </video>
       <audio id="ep-0" controls preload="none" controlslist="nodownload">
         <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-11-29/keystone-grid-radio-weekend-2026-11-29.mp3" type="audio/mpeg">
       </audio>
@@ -338,7 +379,7 @@
   </main>
   <script>
     (function () {
-      var audios = Array.prototype.slice.call(document.querySelectorAll("audio"));
+      var audios = Array.prototype.slice.call(document.querySelectorAll("audio, video"));
       function pauseOthers(current) {
         audios.forEach(function (a) { if (a !== current) a.pause(); });
       }
@@ -351,6 +392,22 @@
           if (!a) return;
           pauseOthers(a);
           if (a.paused) { a.play(); } else { a.pause(); }
+        });
+      });
+      document.querySelectorAll("[data-video]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var v = document.getElementById(btn.getAttribute("data-video"));
+          if (!v) return;
+          if (v.hidden) {
+            v.hidden = false;
+            pauseOthers(v);
+            v.play();
+            btn.textContent = "Hide video";
+          } else {
+            v.pause();
+            v.hidden = true;
+            btn.textContent = btn.getAttribute("data-label") || "Watch";
+          }
         });
       });
     })();
