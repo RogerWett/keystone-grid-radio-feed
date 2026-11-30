@@ -6,7 +6,7 @@
     <description>A short daily briefing on the Mid-Atlantic power grid, infrastructure, and the work of the Keystone family of companies.</description>
     <language>en-us</language>
     <copyright>© 2026 Keystone Grid Radio</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 07:53:29 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:39:08 -0500</lastBuildDate>
     <generator>Keystone Grid Radio publisher</generator>
     <ttl>60</ttl>
     <atom:link href="https://keystone-grid-radio.onrender.com/feed-d8f2a943c732509deb8d42087ca74280.xml" rel="self" type="application/rss+xml"/>
@@ -28,6 +28,20 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Keystone Grid Radio — Monday, November 30, 2026</title>
+      <description>Consumer advocates from across the region asked P.J.M. to hit the brakes on next week's big capacity auction. Over the holiday, P.J.M.'s board gave its answer. No. This is Keystone Grid Radio. It's Monday, November thirtieth. I'm Brian. I'm Max. Welcome back to the work week, everybody. And I'm Lena. Hope you found all your leftovers, and your power came back on. Coming up, why the P.J.M. board says the December auction goes ahead, and what it's thinking about doing to the one after that. The storm cleanup scoreboard. Eleven hundred calls in one day at the Cecil County nine-one-one center.</description>
+      <pubDate>Mon, 30 Nov 2026 05:30:00 -0500</pubDate>
+      <guid isPermaLink="false">kgr-2026-11-30</guid>
+      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-30/keystone-grid-radio-2026-11-30.mp3</link>
+      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-30/keystone-grid-radio-2026-11-30.mp3" length="38433897" type="audio/mpeg"/>
+      <itunes:title>Keystone Grid Radio — Monday, November 30, 2026</itunes:title>
+      <itunes:summary>Consumer advocates from across the region asked P.J.M. to hit the brakes on next week's big capacity auction. Over the holiday, P.J.M.'s board gave its answer. No. This is Keystone Grid Radio. It's Monday, November thirtieth. I'm Brian. I'm Max. Welcome back to the work week, everybody. And I'm Lena. Hope you found all your leftovers, and your power came back on. Coming up, why the P.J.M. board says the December auction goes ahead, and what it's thinking about doing to the one after that. The storm cleanup scoreboard. Eleven hundred calls in one day at the Cecil County nine-one-one center.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>26:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
+    </item>
     <item>
       <title>Keystone Grid Radio — Weekend Edition, Sunday, November 29, 2026</title>
       <description>The last few thousand outages from the Thanksgiving nor'easter are finally coming down. And tonight, another inch of rain rolls in. This is Keystone Grid Radio. It's the Weekend Edition for Sunday, November twenty-ninth. I'm Brian. I'm Max. Second cup already. And I'm Lena. Morning, guys. Enjoy the sunshine while it lasts. That sounds like a warning. Lena, what are we looking at?</description>
