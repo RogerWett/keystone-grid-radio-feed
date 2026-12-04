@@ -6,7 +6,7 @@
     <description>A short daily briefing on the Mid-Atlantic power grid, infrastructure, and the work of the Keystone family of companies.</description>
     <language>en-us</language>
     <copyright>© 2026 Keystone Grid Radio</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 04:23:38 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:03:17 -0500</lastBuildDate>
     <generator>Keystone Grid Radio publisher</generator>
     <ttl>60</ttl>
     <atom:link href="https://keystone-grid-radio.onrender.com/feed-d8f2a943c732509deb8d42087ca74280.xml" rel="self" type="application/rss+xml"/>
@@ -28,6 +28,20 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Keystone Grid Radio — Friday, December 4, 2026</title>
+      <description>Yesterday, at the Interior Department in Washington, the president signed what Axios calls the most consequential energy policy overhaul in years. And it reaches all the way down to the transmission lines crews build every day. This is Keystone Grid Radio. It's Friday, December fourth. I'm Brian. I'm Max. Happy Friday, everybody. And I'm Lena. Good morning! Coming up, that new permitting law, and what it actually changes. Then the P.J.M. auction countdown is down to five days.</description>
+      <pubDate>Fri, 04 Dec 2026 05:30:00 -0500</pubDate>
+      <guid isPermaLink="false">kgr-2026-12-04</guid>
+      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-04/keystone-grid-radio-2026-12-04.mp3</link>
+      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-04/keystone-grid-radio-2026-12-04.mp3" length="39621946" type="audio/mpeg"/>
+      <itunes:title>Keystone Grid Radio — Friday, December 4, 2026</itunes:title>
+      <itunes:summary>Yesterday, at the Interior Department in Washington, the president signed what Axios calls the most consequential energy policy overhaul in years. And it reaches all the way down to the transmission lines crews build every day. This is Keystone Grid Radio. It's Friday, December fourth. I'm Brian. I'm Max. Happy Friday, everybody. And I'm Lena. Good morning! Coming up, that new permitting law, and what it actually changes. Then the P.J.M. auction countdown is down to five days.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>27:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
+    </item>
     <item>
       <title>Keystone Grid Radio — Thursday, December 3, 2026</title>
       <description>Six days. That's how long federal regulators have left to decide whether the biggest power auction in the country goes ahead. And this morning, Maryland's governor is in the fight. This is Keystone Grid Radio. It's Thursday, December third. I'm Brian. I'm Max. Morning, everybody. And I'm Lena. Good morning! Coming up, the P.J.M. auction countdown. Then a Maryland rail line that's ninety-three percent built, and it's stuck on, of all things, utility wires.</description>
