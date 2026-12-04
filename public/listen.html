@@ -144,15 +144,75 @@
       font-weight: 600;
       cursor: pointer;
     }
-    video {
-      display: block;
+    /* Video player (KGR-11, 2026-12-04): custom controls that auto-hide, playing or paused. */
+    .vp {
+      position: relative;
       width: 100%;
       aspect-ratio: 16 / 9;
       margin: 0 0 12px;
       border-radius: 12px;
+      overflow: hidden;
+      background: #000;
+      outline: none;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    .vp[hidden] { display: none; }
+    .vp video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
       background: #000;
     }
-    video[hidden] { display: none; }
+    .vp:fullscreen { width: 100%; height: 100%; aspect-ratio: auto; margin: 0; border-radius: 0; }
+    .vp:-webkit-full-screen { width: 100%; height: 100%; aspect-ratio: auto; margin: 0; border-radius: 0; }
+    .vp-ui { transition: opacity .35s ease; opacity: 1; }
+    .vp.idle .vp-ui { opacity: 0; pointer-events: none; }
+    .vp.idle { cursor: none; }
+    .vp-big {
+      position: absolute;
+      left: 50%; top: 50%;
+      width: 72px; height: 72px;
+      margin: -36px 0 0 -36px;
+      border: 2px solid #d4a848;
+      border-radius: 50%;
+      background: rgba(6,16,24,.72);
+      color: #d4a848;
+      font-size: 30px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      padding: 0 0 0 5px;
+    }
+    .vp.playing .vp-big { display: none; }
+    .vp-bar {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      display: flex; align-items: center; gap: 8px;
+      padding: 18px 10px calc(6px + env(safe-area-inset-bottom, 0px));
+      background: linear-gradient(to top, rgba(6,16,24,.92), rgba(6,16,24,0));
+      color: #e8edf3;
+      font-size: .82rem;
+    }
+    .vp-btn {
+      flex: none;
+      width: 40px; height: 40px;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      color: #e8edf3;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      padding: 0;
+    }
+    .vp-btn:focus-visible, .vp-big:focus-visible, .vp-seek:focus-visible { outline: 2px solid #d4a848; outline-offset: 2px; }
+    .vp-btn svg { width: 22px; height: 22px; fill: currentColor; }
+    .vp-time { flex: none; font-variant-numeric: tabular-nums; min-width: 2.6em; text-align: center; }
+    .vp-seek { flex: 1; min-width: 40px; height: 28px; margin: 0; accent-color: #d4a848; cursor: pointer; }
     audio {
       display: block;
       width: 100%;
@@ -191,9 +251,11 @@
         <button type="button" class="big-play" data-audio="ep-0" aria-label="Play Friday, Dec 4">Play</button>
         <button type="button" class="big-watch" data-video="vid-0" data-label="Watch" aria-label="Watch Friday, Dec 4">Watch</button>
       </div>
-      <video id="vid-0" controls preload="none" playsinline poster="/cover.jpg" hidden>
-        <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-04/keystone-grid-radio-2026-12-04.mp4" type="video/mp4">
-      </video>
+      <div class="vp" id="vp-0" tabindex="0" hidden>
+        <video id="vid-0" controls preload="none" playsinline poster="/cover.jpg">
+          <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-04/keystone-grid-radio-2026-12-04.mp4" type="video/mp4">
+        </video>
+      </div>
       <audio id="ep-0" controls preload="none" controlslist="nodownload">
         <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-04/keystone-grid-radio-2026-12-04.mp3" type="audio/mpeg">
       </audio>
@@ -208,9 +270,11 @@
       <audio id="ep-1" controls preload="none" controlslist="nodownload">
         <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-03/keystone-grid-radio-2026-12-03.mp3" type="audio/mpeg">
       </audio>
-      <video id="vid-1" controls preload="none" playsinline poster="/cover.jpg" hidden>
-        <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-03/keystone-grid-radio-2026-12-03.mp4" type="video/mp4">
-      </video>
+      <div class="vp" id="vp-1" tabindex="0" hidden>
+        <video id="vid-1" controls preload="none" playsinline poster="/cover.jpg">
+          <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-03/keystone-grid-radio-2026-12-03.mp4" type="video/mp4">
+        </video>
+      </div>
       <button type="button" class="watch" data-video="vid-1" data-label="Watch video">Watch video</button>
     </article>
 
@@ -223,9 +287,11 @@
       <audio id="ep-2" controls preload="none" controlslist="nodownload">
         <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-02/keystone-grid-radio-2026-12-02.mp3" type="audio/mpeg">
       </audio>
-      <video id="vid-2" controls preload="none" playsinline poster="/cover.jpg" hidden>
-        <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-02/keystone-grid-radio-2026-12-02.mp4" type="video/mp4">
-      </video>
+      <div class="vp" id="vp-2" tabindex="0" hidden>
+        <video id="vid-2" controls preload="none" playsinline poster="/cover.jpg">
+          <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-02/keystone-grid-radio-2026-12-02.mp4" type="video/mp4">
+        </video>
+      </div>
       <button type="button" class="watch" data-video="vid-2" data-label="Watch video">Watch video</button>
     </article>
 
@@ -238,9 +304,11 @@
       <audio id="ep-3" controls preload="none" controlslist="nodownload">
         <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-01/keystone-grid-radio-2026-12-01.mp3" type="audio/mpeg">
       </audio>
-      <video id="vid-3" controls preload="none" playsinline poster="/cover.jpg" hidden>
-        <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-01/keystone-grid-radio-2026-12-01.mp4" type="video/mp4">
-      </video>
+      <div class="vp" id="vp-3" tabindex="0" hidden>
+        <video id="vid-3" controls preload="none" playsinline poster="/cover.jpg">
+          <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-01/keystone-grid-radio-2026-12-01.mp4" type="video/mp4">
+        </video>
+      </div>
       <button type="button" class="watch" data-video="vid-3" data-label="Watch video">Watch video</button>
     </article>
 
@@ -253,9 +321,11 @@
       <audio id="ep-4" controls preload="none" controlslist="nodownload">
         <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-30/keystone-grid-radio-2026-11-30.mp3" type="audio/mpeg">
       </audio>
-      <video id="vid-4" controls preload="none" playsinline poster="/cover.jpg" hidden>
-        <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-30/keystone-grid-radio-2026-11-30.mp4" type="video/mp4">
-      </video>
+      <div class="vp" id="vp-4" tabindex="0" hidden>
+        <video id="vid-4" controls preload="none" playsinline poster="/cover.jpg">
+          <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-30/keystone-grid-radio-2026-11-30.mp4" type="video/mp4">
+        </video>
+      </div>
       <button type="button" class="watch" data-video="vid-4" data-label="Watch video">Watch video</button>
     </article>
 
@@ -268,9 +338,11 @@
       <audio id="ep-5" controls preload="none" controlslist="nodownload">
         <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-11-29/keystone-grid-radio-weekend-2026-11-29.mp3" type="audio/mpeg">
       </audio>
-      <video id="vid-5" controls preload="none" playsinline poster="/cover.jpg" hidden>
-        <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-11-29/keystone-grid-radio-weekend-2026-11-29.mp4" type="video/mp4">
-      </video>
+      <div class="vp" id="vp-5" tabindex="0" hidden>
+        <video id="vid-5" controls preload="none" playsinline poster="/cover.jpg">
+          <source src="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-11-29/keystone-grid-radio-weekend-2026-11-29.mp4" type="video/mp4">
+        </video>
+      </div>
       <button type="button" class="watch" data-video="vid-5" data-label="Watch video">Watch video</button>
     </article>
 
@@ -469,18 +541,174 @@
           if (a.paused) { a.play(); } else { a.pause(); }
         });
       });
+      var ICON = {
+        play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
+        pause: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>',
+        vol: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg>',
+        mute: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm18.6 1.4L20.2 9 18 11.2 15.8 9l-1.4 1.4 2.2 2.2-2.2 2.2 1.4 1.4 2.2-2.2 2.2 2.2 1.4-1.4-2.2-2.2z"/></svg>',
+        fs: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>',
+        fsx: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16h3v3h2v-5H5v2zm3-8H5v2h5V5H8v3zm6 11h2v-3h3v-2h-5v5zm2-11V5h-2v5h5V8h-3z"/></svg>'
+      };
+      var IDLE_MS = 2500;
+      function fmt(t) {
+        if (!isFinite(t) || t < 0) t = 0;
+        t = Math.floor(t);
+        var h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = t % 60;
+        return (h ? h + ":" + (m < 10 ? "0" : "") : "") + m + ":" + (s < 10 ? "0" : "") + s;
+      }
+      function fsElement() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
+      function makePlayer(wrap) {
+        var v = wrap.querySelector("video");
+        if (!v) return null;
+        v.controls = false;
+        v.removeAttribute("controls");
+        var ui = document.createElement("div");
+        ui.innerHTML =
+          '<button type="button" class="vp-ui vp-big" aria-label="Play">' + ICON.play + '</button>' +
+          '<div class="vp-ui vp-bar">' +
+            '<button type="button" class="vp-btn vp-play" aria-label="Play">' + ICON.play + '</button>' +
+            '<span class="vp-time vp-cur">0:00</span>' +
+            '<input class="vp-seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Seek">' +
+            '<span class="vp-time vp-dur">0:00</span>' +
+            '<button type="button" class="vp-btn vp-mute" aria-label="Mute">' + ICON.vol + '</button>' +
+            '<button type="button" class="vp-btn vp-fs" aria-label="Full screen">' + ICON.fs + '</button>' +
+          '</div>';
+        while (ui.firstChild) wrap.appendChild(ui.firstChild);
+        var big = wrap.querySelector(".vp-big"), playBtn = wrap.querySelector(".vp-play"),
+            cur = wrap.querySelector(".vp-cur"), dur = wrap.querySelector(".vp-dur"),
+            seek = wrap.querySelector(".vp-seek"), muteBtn = wrap.querySelector(".vp-mute"),
+            fsBtn = wrap.querySelector(".vp-fs");
+        var timer = null, seeking = false;
+        function hideSoon() {
+          clearTimeout(timer);
+          timer = setTimeout(function () { if (!seeking) wrap.classList.add("idle"); }, IDLE_MS);
+        }
+        function show() { wrap.classList.remove("idle"); hideSoon(); }
+        function hideNow() { clearTimeout(timer); wrap.classList.add("idle"); }
+        function toggle() {
+          if (v.paused || v.ended) { pauseOthers(v); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          else v.pause();
+        }
+        function syncPlay() {
+          var playing = !v.paused && !v.ended;
+          wrap.classList.toggle("playing", playing);
+          playBtn.innerHTML = playing ? ICON.pause : ICON.play;
+          playBtn.setAttribute("aria-label", playing ? "Pause" : "Play");
+        }
+        function syncTime() {
+          var d = v.duration;
+          dur.textContent = fmt(d);
+          if (!seeking) {
+            cur.textContent = fmt(v.currentTime);
+            seek.value = (isFinite(d) && d > 0) ? Math.round(v.currentTime / d * 1000) : 0;
+          }
+        }
+        function syncMute() {
+          muteBtn.innerHTML = v.muted ? ICON.mute : ICON.vol;
+          muteBtn.setAttribute("aria-label", v.muted ? "Unmute" : "Mute");
+        }
+        function canWrapFs() {
+          return !!(wrap.requestFullscreen || wrap.webkitRequestFullscreen) &&
+                 (document.fullscreenEnabled !== false || document.webkitFullscreenEnabled);
+        }
+        function enterFs() {
+          var p = null;
+          try {
+            if (wrap.requestFullscreen) p = wrap.requestFullscreen({ navigationUI: "hide" });
+            else if (wrap.webkitRequestFullscreen) wrap.webkitRequestFullscreen();
+          } catch (e) { p = null; }
+          if (p && p.then) {
+            p.then(function () {
+              try { if (screen.orientation && screen.orientation.lock) screen.orientation.lock("landscape").catch(function () {}); } catch (e) {}
+            }).catch(function () {});
+          }
+        }
+        function toggleFs() {
+          if (fsElement() === wrap) {
+            if (document.exitFullscreen) document.exitFullscreen().catch(function () {});
+            else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+          } else if (canWrapFs()) {
+            enterFs();
+          } else if (v.webkitEnterFullscreen) {
+            /* iPhone Safari: only the video itself can go full screen; iOS shows its own controls there. */
+            try { v.webkitEnterFullscreen(); } catch (e) {}
+          }
+        }
+        function onFsChange() {
+          var on = fsElement() === wrap;
+          fsBtn.innerHTML = on ? ICON.fsx : ICON.fs;
+          fsBtn.setAttribute("aria-label", on ? "Exit full screen" : "Full screen");
+          if (!on) { try { if (screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); } catch (e) {} }
+          show();
+        }
+        big.addEventListener("click", function (e) { e.stopPropagation(); toggle(); show(); });
+        playBtn.addEventListener("click", function (e) { e.stopPropagation(); toggle(); show(); });
+        muteBtn.addEventListener("click", function (e) { e.stopPropagation(); v.muted = !v.muted; show(); });
+        fsBtn.addEventListener("click", function (e) { e.stopPropagation(); toggleFs(); show(); });
+        seek.addEventListener("input", function () {
+          seeking = true; show();
+          var d = v.duration;
+          if (isFinite(d) && d > 0) cur.textContent = fmt(seek.value / 1000 * d);
+        });
+        seek.addEventListener("change", function () {
+          var d = v.duration;
+          if (isFinite(d) && d > 0) v.currentTime = seek.value / 1000 * d;
+          seeking = false; show();
+        });
+        /* Touch: a tap on the picture shows or hides the controls. Mouse: a click plays or pauses. */
+        var lastPointer = "mouse", wasIdle = false;
+        wrap.addEventListener("pointerdown", function (e) { lastPointer = e.pointerType || "mouse"; wasIdle = wrap.classList.contains("idle"); }, true);
+        v.addEventListener("click", function () {
+          if (lastPointer === "touch" || lastPointer === "pen") {
+            if (wasIdle) show(); else hideNow();
+          } else { toggle(); show(); }
+        });
+        v.addEventListener("dblclick", function () { toggleFs(); });
+        wrap.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse") show(); });
+        wrap.addEventListener("mouseleave", function () { if (!seeking) hideNow(); });
+        wrap.addEventListener("focusin", function (e) { try { if (e.target.matches(":focus-visible")) show(); } catch (x) {} });
+        wrap.addEventListener("keydown", function (e) {
+          if (e.target === seek && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { show(); return; }
+          var k = e.key, handled = true;
+          if (k === " " || k === "k" || k === "K") {
+            if (e.target.tagName === "BUTTON" && k === " ") { handled = false; } else toggle();
+          }
+          else if (k === "ArrowLeft") v.currentTime = Math.max(0, v.currentTime - 10);
+          else if (k === "ArrowRight") v.currentTime = Math.min(v.duration || 0, v.currentTime + 10);
+          else if (k === "f" || k === "F") toggleFs();
+          else if (k === "m" || k === "M") v.muted = !v.muted;
+          else handled = false;
+          if (handled) e.preventDefault();
+          show();
+        });
+        ["play", "pause", "ended"].forEach(function (ev) { v.addEventListener(ev, function () { syncPlay(); show(); }); });
+        ["timeupdate", "durationchange", "loadedmetadata", "seeked"].forEach(function (ev) { v.addEventListener(ev, syncTime); });
+        v.addEventListener("volumechange", syncMute);
+        document.addEventListener("fullscreenchange", onFsChange);
+        document.addEventListener("webkitfullscreenchange", onFsChange);
+        syncPlay(); syncTime(); syncMute();
+        return { show: show, video: v, exitFs: function () { if (fsElement() === wrap) toggleFs(); } };
+      }
+      var players = {};
+      document.querySelectorAll(".vp").forEach(function (wrap) {
+        var pl = makePlayer(wrap);
+        if (pl) players[pl.video.id] = { wrap: wrap, pl: pl };
+      });
       document.querySelectorAll("[data-video]").forEach(function (btn) {
         btn.addEventListener("click", function () {
-          var v = document.getElementById(btn.getAttribute("data-video"));
-          if (!v) return;
-          if (v.hidden) {
-            v.hidden = false;
+          var entry = players[btn.getAttribute("data-video")];
+          if (!entry) return;
+          var v = entry.pl.video;
+          if (entry.wrap.hidden) {
+            entry.wrap.hidden = false;
             pauseOthers(v);
-            v.play();
+            var p = v.play(); if (p && p.catch) p.catch(function () {});
+            entry.pl.show();
             btn.textContent = "Hide video";
           } else {
+            entry.pl.exitFs();
             v.pause();
-            v.hidden = true;
+            entry.wrap.hidden = true;
             btn.textContent = btn.getAttribute("data-label") || "Watch";
           }
         });
