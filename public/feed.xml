@@ -6,7 +6,7 @@
     <description>A short daily briefing on the Mid-Atlantic power grid, infrastructure, and the work of the Keystone family of companies.</description>
     <language>en-us</language>
     <copyright>© 2026 Keystone Grid Radio</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 06:46:37 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:45:15 -0500</lastBuildDate>
     <generator>Keystone Grid Radio publisher</generator>
     <ttl>60</ttl>
     <atom:link href="https://keystone-grid-radio.onrender.com/feed-d8f2a943c732509deb8d42087ca74280.xml" rel="self" type="application/rss+xml"/>
@@ -28,6 +28,20 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Keystone Grid Radio — Weekend Edition, Sunday, December 6, 2026</title>
+      <description>More tankers hit off the coast of the Emirates, and Iran now claims that American jet was shot down by its own side. Plus, a three-billion-dollar power line that connects the East and the West. This is Keystone Grid Radio. It's the Weekend Edition for Sunday, December sixth. I'm Brian. I'm Max. And yes, I brought the good coffee this time. And I'm Lena. Max, you brought the good coffee, or you brought coffee and called it good? Let's not get into it on air.</description>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 -0500</pubDate>
+      <guid isPermaLink="false">kgr-weekend-2026-12-06</guid>
+      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-12-06/keystone-grid-radio-weekend-2026-12-06.mp3</link>
+      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-12-06/keystone-grid-radio-weekend-2026-12-06.mp3" length="15063501" type="audio/mpeg"/>
+      <itunes:title>Keystone Grid Radio — Weekend Edition, Sunday, December 6, 2026</itunes:title>
+      <itunes:summary>More tankers hit off the coast of the Emirates, and Iran now claims that American jet was shot down by its own side. Plus, a three-billion-dollar power line that connects the East and the West. This is Keystone Grid Radio. It's the Weekend Edition for Sunday, December sixth. I'm Brian. I'm Max. And yes, I brought the good coffee this time. And I'm Lena. Max, you brought the good coffee, or you brought coffee and called it good? Let's not get into it on air.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>10:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
+    </item>
     <item>
       <title>Keystone Grid Radio — Weekend Edition, Saturday, December 5, 2026</title>
       <description>A U.S. fighter jet goes down near the Strait of Hormuz, and the pilot gets picked up by a drone boat. Plus, Amazon puts real money on the table for Pennsylvania power bills. This is Keystone Grid Radio. It's the Weekend Edition for Saturday, December fifth. I'm Brian. I'm Max. Second cup already. And I'm Lena. Morning, guys. And it's going to feel like October out there. In December? Okay, Lena, let's hear it.</description>
