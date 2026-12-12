@@ -6,7 +6,7 @@
     <description>A short daily briefing on the Mid-Atlantic power grid, infrastructure, and the work of the Keystone family of companies.</description>
     <language>en-us</language>
     <copyright>© 2026 Keystone Grid Radio</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 06:07:36 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:45:28 -0500</lastBuildDate>
     <generator>Keystone Grid Radio publisher</generator>
     <ttl>60</ttl>
     <atom:link href="https://keystone-grid-radio.onrender.com/feed-d8f2a943c732509deb8d42087ca74280.xml" rel="self" type="application/rss+xml"/>
@@ -28,6 +28,20 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Keystone Grid Radio — Weekend Edition, Saturday, December 12, 2026</title>
+      <description>The government stays open. The Senate beat the midnight deadline with hours to spare. Plus, Maryland's new energy bill credits are set to start, and we'll tell you what they cost everybody else. This is Keystone Grid Radio. It's the Weekend Edition for Saturday, December twelfth. I'm Brian. I'm Max. And yes, I made the coffee this time. And I'm Lena. It was decaf, Max. It was not decaf! It tasted like decaf. Lena, save us. How's it looking out there?</description>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 -0500</pubDate>
+      <guid isPermaLink="false">kgr-weekend-2026-12-12</guid>
+      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-12-12/keystone-grid-radio-weekend-2026-12-12.mp3</link>
+      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-12-12/keystone-grid-radio-weekend-2026-12-12.mp3" length="16290420" type="audio/mpeg"/>
+      <itunes:title>Keystone Grid Radio — Weekend Edition, Saturday, December 12, 2026</itunes:title>
+      <itunes:summary>The government stays open. The Senate beat the midnight deadline with hours to spare. Plus, Maryland's new energy bill credits are set to start, and we'll tell you what they cost everybody else. This is Keystone Grid Radio. It's the Weekend Edition for Saturday, December twelfth. I'm Brian. I'm Max. And yes, I made the coffee this time. And I'm Lena. It was decaf, Max. It was not decaf! It tasted like decaf. Lena, save us. How's it looking out there?</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>11:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
+    </item>
     <item>
       <title>Keystone Grid Radio — Friday, December 11, 2026</title>
       <description>A giant A.I. data center campus in West Virginia has hit pause, because the money to finish it isn't lined up yet. And Wall Street took a three percent hit on Thursday. This is Keystone Grid Radio. It's Friday, December eleventh. I'm Brian. I'm Max. And yes, I checked the calendar twice. It really is Friday. And I'm Lena. Good morning. Max, you check it every Friday. And every Friday, it pays off. Coming up, what that paused data center means for the utilities planning around A.I. demand, and a new pledge in Baltimore aimed at B.G.E. as its rate case moves along.</description>
