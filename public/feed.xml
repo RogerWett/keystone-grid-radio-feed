@@ -6,7 +6,7 @@
     <description>A short daily briefing on the Mid-Atlantic power grid, infrastructure, and the work of the Keystone family of companies.</description>
     <language>en-us</language>
     <copyright>© 2026 Keystone Grid Radio</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 06:45:28 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:53:44 -0500</lastBuildDate>
     <generator>Keystone Grid Radio publisher</generator>
     <ttl>60</ttl>
     <atom:link href="https://keystone-grid-radio.onrender.com/feed-d8f2a943c732509deb8d42087ca74280.xml" rel="self" type="application/rss+xml"/>
@@ -28,6 +28,20 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Keystone Grid Radio — Weekend Edition, Sunday, December 13, 2026</title>
+      <description>A string of blasts flattens an explosives factory in Serbia. And here at home, Maryland declares a state of emergency over A.I.-driven cyberattacks. This is Keystone Grid Radio. It's the Weekend Edition for Sunday, December thirteenth. I'm Brian. I'm Max. And before anybody asks, the coffee is fully caffeinated today. I checked the bag twice. And I'm Lena. Max, I watched you read that bag. It took you a while. It's a complicated bag! It's a bag of coffee, Max. Lena, what's it doing out there?</description>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 -0500</pubDate>
+      <guid isPermaLink="false">kgr-weekend-2026-12-13</guid>
+      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-12-13/keystone-grid-radio-weekend-2026-12-13.mp3</link>
+      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-12-13/keystone-grid-radio-weekend-2026-12-13.mp3" length="16083530" type="audio/mpeg"/>
+      <itunes:title>Keystone Grid Radio — Weekend Edition, Sunday, December 13, 2026</itunes:title>
+      <itunes:summary>A string of blasts flattens an explosives factory in Serbia. And here at home, Maryland declares a state of emergency over A.I.-driven cyberattacks. This is Keystone Grid Radio. It's the Weekend Edition for Sunday, December thirteenth. I'm Brian. I'm Max. And before anybody asks, the coffee is fully caffeinated today. I checked the bag twice. And I'm Lena. Max, I watched you read that bag. It took you a while. It's a complicated bag! It's a bag of coffee, Max. Lena, what's it doing out there?</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>11:10</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
+    </item>
     <item>
       <title>Keystone Grid Radio — Weekend Edition, Saturday, December 12, 2026</title>
       <description>The government stays open. The Senate beat the midnight deadline with hours to spare. Plus, Maryland's new energy bill credits are set to start, and we'll tell you what they cost everybody else. This is Keystone Grid Radio. It's the Weekend Edition for Saturday, December twelfth. I'm Brian. I'm Max. And yes, I made the coffee this time. And I'm Lena. It was decaf, Max. It was not decaf! It tasted like decaf. Lena, save us. How's it looking out there?</description>
@@ -431,20 +445,6 @@
       <itunes:summary>Morning. So, did either of you have to fly anywhere this weekend? Thankfully, no. Because, wow. Yeah, let's just start there. The ground stop lifted last night, but the delays didn't really go anywhere. No. As of about twenty to ten this morning, FlightAware had more than thirty-seven hundred U.S. flights canceled for Saturday, and close to two thousand delayed. And that's on top of Friday, which had about nine thousand cancellations and more than seven thousand delays. To be fair, some of Friday was weather.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>9:04</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
-    </item>
-    <item>
-      <title>Keystone Grid Radio — Friday, November 13, 2026</title>
-      <description>The tape just did a backflip this afternoon. Those hopeful futures from this morning? Yeah. The cash market did not get the memo. Friday afternoon update, November thirteenth, a little after one fifteen Eastern. I'm Max. This hour of Keystone Grid Radio is brought to you by the Keystone family of companies: Utilitrain, A.U.I. Power, A.T.E.C., and U.C.S. And it is a very different tape than the one we previewed before the open.</description>
-      <pubDate>Fri, 13 Nov 2026 13:15:00 -0500</pubDate>
-      <guid isPermaLink="false">kgr-2026-11-13</guid>
-      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-13/keystone-grid-radio-2026-11-13.mp3</link>
-      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-13/keystone-grid-radio-2026-11-13.mp3" length="12938805" type="audio/mpeg"/>
-      <itunes:title>Keystone Grid Radio — Friday, November 13, 2026</itunes:title>
-      <itunes:summary>The tape just did a backflip this afternoon. Those hopeful futures from this morning? Yeah. The cash market did not get the memo. Friday afternoon update, November thirteenth, a little after one fifteen Eastern. I'm Max. This hour of Keystone Grid Radio is brought to you by the Keystone family of companies: Utilitrain, A.U.I. Power, A.T.E.C., and U.C.S. And it is a very different tape than the one we previewed before the open.</itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>8:59</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
     </item>
