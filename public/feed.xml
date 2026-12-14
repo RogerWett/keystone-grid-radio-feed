@@ -6,7 +6,7 @@
     <description>A short daily briefing on the Mid-Atlantic power grid, infrastructure, and the work of the Keystone family of companies.</description>
     <language>en-us</language>
     <copyright>© 2026 Keystone Grid Radio</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 06:53:44 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:09:05 -0500</lastBuildDate>
     <generator>Keystone Grid Radio publisher</generator>
     <ttl>60</ttl>
     <atom:link href="https://keystone-grid-radio.onrender.com/feed-d8f2a943c732509deb8d42087ca74280.xml" rel="self" type="application/rss+xml"/>
@@ -28,6 +28,20 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Keystone Grid Radio — Monday, December 14, 2026</title>
+      <description>The grid's biggest power auction closes tomorrow, and Maryland's consumer advocate says it could add ten to twenty dollars a month to home electric bills a few years from now. This is Keystone Grid Radio. It's Monday, December fourteenth. I'm Brian. I'm Max. Good morning. And I want it on the record, I was here before Brian today. And I'm Lena. Max, you were here before Brian because you slept in the parking lot. I call that commitment. I call it a cry for help. Coming up, that P.J.M. auction, plus a new fight in D.C. over what Exelon's own complaint at the federal level could mean for Pepco…</description>
+      <pubDate>Mon, 14 Dec 2026 05:30:00 -0500</pubDate>
+      <guid isPermaLink="false">kgr-2026-12-14</guid>
+      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-14/keystone-grid-radio-2026-12-14.mp3</link>
+      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-14/keystone-grid-radio-2026-12-14.mp3" length="38471514" type="audio/mpeg"/>
+      <itunes:title>Keystone Grid Radio — Monday, December 14, 2026</itunes:title>
+      <itunes:summary>The grid's biggest power auction closes tomorrow, and Maryland's consumer advocate says it could add ten to twenty dollars a month to home electric bills a few years from now. This is Keystone Grid Radio. It's Monday, December fourteenth. I'm Brian. I'm Max. Good morning. And I want it on the record, I was here before Brian today. And I'm Lena. Max, you were here before Brian because you slept in the parking lot. I call that commitment. I call it a cry for help. Coming up, that P.J.M. auction, plus a new fight in D.C. over what Exelon's own complaint at the federal level could mean for Pepco…</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>26:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
+    </item>
     <item>
       <title>Keystone Grid Radio — Weekend Edition, Sunday, December 13, 2026</title>
       <description>A string of blasts flattens an explosives factory in Serbia. And here at home, Maryland declares a state of emergency over A.I.-driven cyberattacks. This is Keystone Grid Radio. It's the Weekend Edition for Sunday, December thirteenth. I'm Brian. I'm Max. And before anybody asks, the coffee is fully caffeinated today. I checked the bag twice. And I'm Lena. Max, I watched you read that bag. It took you a while. It's a complicated bag! It's a bag of coffee, Max. Lena, what's it doing out there?</description>
@@ -403,20 +417,6 @@
       <itunes:summary>Morning. So P.J.M. filed its big data-center plan last night. And the headline is speed. It wants to cut the study time to hook up power plants and big loads from two years to one. Half the time. But there's a catch for the data centers, and we'll get to it. Plus a sunny week for field crews, a transformer fire on the Shore, and Chapter Two of Combat Chronicles to close it out.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>9:47</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
-    </item>
-    <item>
-      <title>Keystone Grid Radio — Monday, November 16, 2026</title>
-      <description>Morning. So, P.J.M. is back at the drawing board today. It said it would refile its data-center rules on or about today, after Ferc sent most of the first version back. And it's doing that while its own market monitor says the December auction could add another five to ten billion dollars to bills. Big Monday. We'll get into that, plus a data-center zoning vote right here in Cecil County tonight, and a brand-new chapter of Combat Chronicles to close the show.</description>
-      <pubDate>Mon, 16 Nov 2026 05:30:00 -0500</pubDate>
-      <guid isPermaLink="false">kgr-2026-11-16</guid>
-      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-16/keystone-grid-radio-2026-11-16.mp3</link>
-      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-16/keystone-grid-radio-2026-11-16.mp3" length="16046541" type="audio/mpeg"/>
-      <itunes:title>Keystone Grid Radio — Monday, November 16, 2026</itunes:title>
-      <itunes:summary>Morning. So, P.J.M. is back at the drawing board today. It said it would refile its data-center rules on or about today, after Ferc sent most of the first version back. And it's doing that while its own market monitor says the December auction could add another five to ten billion dollars to bills. Big Monday. We'll get into that, plus a data-center zoning vote right here in Cecil County tonight, and a brand-new chapter of Combat Chronicles to close the show.</itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>11:09</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
     </item>
