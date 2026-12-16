@@ -6,7 +6,7 @@
     <description>A short daily briefing on the Mid-Atlantic power grid, infrastructure, and the work of the Keystone family of companies.</description>
     <language>en-us</language>
     <copyright>© 2026 Keystone Grid Radio</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 04:30:32 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:08:46 -0500</lastBuildDate>
     <generator>Keystone Grid Radio publisher</generator>
     <ttl>60</ttl>
     <atom:link href="https://keystone-grid-radio.onrender.com/feed-d8f2a943c732509deb8d42087ca74280.xml" rel="self" type="application/rss+xml"/>
@@ -28,6 +28,20 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Keystone Grid Radio — Wednesday, December 16, 2026</title>
+      <description>Seventy-two elected officials put their names on one letter yesterday, and it has one message for Maryland regulators. Do not give B.G.E. its rate increase. This is Keystone Grid Radio. It's Wednesday, December sixteenth. I'm Brian. I'm Max. And I brought donuts today, so be nice to me. And I'm Lena. He brought one donut, Brian. He's holding it. It's a sharing donut. Eventually. Coming up, the B.G.E. rate fight, the P.J.M. auction is closed and the grid operator is warning it may come up short again, and a Pennsylvania utility tries a new way to plug in data centers faster.</description>
+      <pubDate>Wed, 16 Dec 2026 05:30:00 -0500</pubDate>
+      <guid isPermaLink="false">kgr-2026-12-16</guid>
+      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-16/keystone-grid-radio-2026-12-16.mp3</link>
+      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-16/keystone-grid-radio-2026-12-16.mp3" length="33087363" type="audio/mpeg"/>
+      <itunes:title>Keystone Grid Radio — Wednesday, December 16, 2026</itunes:title>
+      <itunes:summary>Seventy-two elected officials put their names on one letter yesterday, and it has one message for Maryland regulators. Do not give B.G.E. its rate increase. This is Keystone Grid Radio. It's Wednesday, December sixteenth. I'm Brian. I'm Max. And I brought donuts today, so be nice to me. And I'm Lena. He brought one donut, Brian. He's holding it. It's a sharing donut. Eventually. Coming up, the B.G.E. rate fight, the P.J.M. auction is closed and the grid operator is warning it may come up short again, and a Pennsylvania utility tries a new way to plug in data centers faster.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>22:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
+    </item>
     <item>
       <title>Keystone Grid Radio — Tuesday, December 15, 2026</title>
       <description>Bidding closes today in the biggest power auction on the grid, and Maryland is still saying the bill for all those data centers should not land on your kitchen table. This is Keystone Grid Radio. It's Tuesday, December fifteenth. I'm Brian. I'm Max. And for the record, I did not sleep in the parking lot last night. And I'm Lena. He slept in the break room. I have the photos. That is a private matter between me and the vending machine. Coming up, the P.J.M. auction closes, Maryland's state of emergency over A.I. cyberattacks, and a bill break for some Delmarva Power and B.G.E. customers that…</description>
@@ -431,20 +445,6 @@
       <itunes:summary>Morning. So, remember that ground stop on Friday? We finally know a little more about what actually caused it. And honestly, it sounds a lot like our world. Copper, fiber, and one router. Okay, that got my attention. Let's start there, then the week ahead, and a little A.I. talk before we go.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>7:59</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
-    </item>
-    <item>
-      <title>Keystone Grid Radio — Weekend Edition, Saturday, November 14, 2026</title>
-      <description>Morning. So, did either of you have to fly anywhere this weekend? Thankfully, no. Because, wow. Yeah, let's just start there. The ground stop lifted last night, but the delays didn't really go anywhere. No. As of about twenty to ten this morning, FlightAware had more than thirty-seven hundred U.S. flights canceled for Saturday, and close to two thousand delayed. And that's on top of Friday, which had about nine thousand cancellations and more than seven thousand delays. To be fair, some of Friday was weather.</description>
-      <pubDate>Sat, 14 Nov 2026 08:00:00 -0500</pubDate>
-      <guid isPermaLink="false">kgr-weekend-2026-11-14</guid>
-      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-11-14/keystone-grid-radio-weekend-2026-11-14.mp3</link>
-      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-11-14/keystone-grid-radio-weekend-2026-11-14.mp3" length="13046639" type="audio/mpeg"/>
-      <itunes:title>Keystone Grid Radio — Weekend Edition, Saturday, November 14, 2026</itunes:title>
-      <itunes:summary>Morning. So, did either of you have to fly anywhere this weekend? Thankfully, no. Because, wow. Yeah, let's just start there. The ground stop lifted last night, but the delays didn't really go anywhere. No. As of about twenty to ten this morning, FlightAware had more than thirty-seven hundred U.S. flights canceled for Saturday, and close to two thousand delayed. And that's on top of Friday, which had about nine thousand cancellations and more than seven thousand delays. To be fair, some of Friday was weather.</itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>9:04</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
     </item>
