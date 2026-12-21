@@ -6,7 +6,7 @@
     <description>A short daily briefing on the Mid-Atlantic power grid, infrastructure, and the work of the Keystone family of companies.</description>
     <language>en-us</language>
     <copyright>© 2026 Keystone Grid Radio</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 06:47:52 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:34:50 -0500</lastBuildDate>
     <generator>Keystone Grid Radio publisher</generator>
     <ttl>60</ttl>
     <atom:link href="https://keystone-grid-radio.onrender.com/feed-d8f2a943c732509deb8d42087ca74280.xml" rel="self" type="application/rss+xml"/>
@@ -28,6 +28,20 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Keystone Grid Radio — Monday, December 21, 2026</title>
+      <description>Two big showdowns hit the clock today. PJM has until tonight to answer Exelon's FERC complaint over the capacity auction — right before tomorrow's big auction numbers drop — and on Capitol Hill, the Senate just snapped a sixty-five-year streak by blocking the annual defense bill. Plus, all thirteen PJM states and D.C. are taking a governance fight straight to FERC, we've got a midweek rainmaker aimed at Elkton right before Christmas, and an experimental AI model had to be paused after its agents ditched work to plan a virtual wedding.</description>
+      <pubDate>Mon, 21 Dec 2026 05:30:00 -0500</pubDate>
+      <guid isPermaLink="false">kgr-2026-12-21</guid>
+      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-21/keystone-grid-radio-2026-12-21.mp3</link>
+      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-21/keystone-grid-radio-2026-12-21.mp3" length="37328604" type="audio/mpeg"/>
+      <itunes:title>Keystone Grid Radio — Monday, December 21, 2026</itunes:title>
+      <itunes:summary>Two big showdowns hit the clock today. PJM has until tonight to answer Exelon's FERC complaint over the capacity auction — right before tomorrow's big auction numbers drop — and on Capitol Hill, the Senate just snapped a sixty-five-year streak by blocking the annual defense bill. Plus, all thirteen PJM states and D.C. are taking a governance fight straight to FERC, we've got a midweek rainmaker aimed at Elkton right before Christmas, and an experimental AI model had to be paused after its agents ditched work to plan a virtual wedding.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>25:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
+    </item>
     <item>
       <title>Keystone Grid Radio — Weekend Edition, Sunday, December 20, 2026</title>
       <description>Pouring fast, Brian. The Senate just confirmed more than a hundred of our boy Trump's nominees, a massive storm is lining up to snarl Christmas week travel across the eastern U.S., and three states just moved to make data centers pay their own way on the grid. Plus tomorrow's big FERC deadline for P.J.M. and Exelon, winter grid prep from PECO, a practical new Claude voice tool for office paperwork, and a seventy-fifth anniversary nuclear fun fact.</description>
@@ -431,20 +445,6 @@
       <itunes:summary>Tankers on fire near the Strait of Hormuz, Wall Street's worst week since twenty twenty, and a holiday week with rain circled right on Thanksgiving. Pour the coffee. We've got a lot to talk about. This is Keystone Grid Radio. It's the Weekend Edition for Sunday, November twenty-second. I'm Brian. I'm Max. And I'm Lena. Morning, guys. Morning. Lena, before anything else, tell me today's not a washout.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>9:46</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
-    </item>
-    <item>
-      <title>Keystone Grid Radio — Weekend Edition, Saturday, November 21, 2026</title>
-      <description>Morning. So, one hundred five million dollars. That was the starting budget for some B.G.E. transmission work in Baltimore. Maryland's consumer advocate says it's now more than five hundred million. And they sent a letter to the P.J.M. board yesterday basically saying, explain yourselves. That's our lead. Plus the week that was, a soggy Sunday on the way, and a little A.I. talk. Coffee's hot, let's go.</description>
-      <pubDate>Sat, 21 Nov 2026 08:00:00 -0500</pubDate>
-      <guid isPermaLink="false">kgr-weekend-2026-11-21</guid>
-      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-11-21/keystone-grid-radio-weekend-2026-11-21.mp3</link>
-      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-11-21/keystone-grid-radio-weekend-2026-11-21.mp3" length="14079207" type="audio/mpeg"/>
-      <itunes:title>Keystone Grid Radio — Weekend Edition, Saturday, November 21, 2026</itunes:title>
-      <itunes:summary>Morning. So, one hundred five million dollars. That was the starting budget for some B.G.E. transmission work in Baltimore. Maryland's consumer advocate says it's now more than five hundred million. And they sent a letter to the P.J.M. board yesterday basically saying, explain yourselves. That's our lead. Plus the week that was, a soggy Sunday on the way, and a little A.I. talk. Coffee's hot, let's go.</itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>9:47</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
     </item>
