@@ -6,7 +6,7 @@
     <description>A short daily briefing on the Mid-Atlantic power grid, infrastructure, and the work of the Keystone family of companies.</description>
     <language>en-us</language>
     <copyright>© 2026 Keystone Grid Radio</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 05:29:08 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:29:34 -0500</lastBuildDate>
     <generator>Keystone Grid Radio publisher</generator>
     <ttl>60</ttl>
     <atom:link href="https://keystone-grid-radio.onrender.com/feed-d8f2a943c732509deb8d42087ca74280.xml" rel="self" type="application/rss+xml"/>
@@ -28,6 +28,20 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Keystone Grid Radio — Friday, December 25, 2026</title>
+      <description>Christmas morning, and the big Christmas Eve storm has mostly moved on. As of three this morning, an independent outage tracker showed fewer than sixteen hundred B.G.E. customers without power, and just nineteen across all of Delmarva Power. That's a good Christmas present for a lot of families. And in Washington, the Energy Department has put out draft rules that could let it block foreign-made equipment from the bulk power grid. Utilities say the details will matter a lot.</description>
+      <pubDate>Fri, 25 Dec 2026 05:30:00 -0500</pubDate>
+      <guid isPermaLink="false">kgr-2026-12-25</guid>
+      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-25/keystone-grid-radio-2026-12-25.mp3</link>
+      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-25/keystone-grid-radio-2026-12-25.mp3" length="34286697" type="audio/mpeg"/>
+      <itunes:title>Keystone Grid Radio — Friday, December 25, 2026</itunes:title>
+      <itunes:summary>Christmas morning, and the big Christmas Eve storm has mostly moved on. As of three this morning, an independent outage tracker showed fewer than sixteen hundred B.G.E. customers without power, and just nineteen across all of Delmarva Power. That's a good Christmas present for a lot of families. And in Washington, the Energy Department has put out draft rules that could let it block foreign-made equipment from the bulk power grid. Utilities say the details will matter a lot.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>23:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
+    </item>
     <item>
       <title>Keystone Grid Radio — Thursday, December 24, 2026</title>
       <description>"A predictable, self-inflicted wound." That's how the independent watchdog of America's biggest power grid describes this week's sixteen-gigawatt shortfall, and he wants P.J.M. to stop hooking up data centers. Right now. Big Tech, bring your own power or wait in line. That's the message. Plus a soaking Christmas Eve storm rolling across Maryland and Delaware, and utility crews staged and ready. And stay with us for Combat Chronicles. It's the day after Christmas in Bastogne, Patton's tanks are racing up from the south, and somebody inside the ring gave Jimmy away.</description>
@@ -431,20 +445,6 @@
       <itunes:summary>Overnight, the Weather Service upgraded Cecil County from a Wind Advisory to a High Wind Warning. Gusts around sixty miles an hour, today, Thanksgiving Day. And up in New York, for the first time in its hundred-year history, the Macy's parade has been postponed. This is Keystone Grid Radio. It's Thursday, November twenty-sixth, Thanksgiving Day. I'm Brian. I'm Max. Happy Thanksgiving. And I'm Lena. Happy Thanksgiving, everybody. And if you're on the road or on a job this morning, thank you.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>26:26</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
-    </item>
-    <item>
-      <title>Keystone Grid Radio — Wednesday, November 25, 2026</title>
-      <description>Overnight, the Weather Service put a Wind Advisory on most of Maryland, including Cecil County. Thursday, Thanksgiving Day, gusts up to fifty-five miles an hour, on top of one to two inches of rain. Your holiday has a forecast, and it's not a quiet one. This is Keystone Grid Radio. It's Wednesday, November twenty-fifth, the day before Thanksgiving. I'm Brian. I'm Max. And I'm Lena. Good morning, everybody. Big travel day. Big everything day. Coming up, how the utilities are getting ready for that storm, some actual good news on Delaware gas bills, a small Cecil County river town hitting the…</description>
-      <pubDate>Wed, 25 Nov 2026 05:30:00 -0500</pubDate>
-      <guid isPermaLink="false">kgr-2026-11-25</guid>
-      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-25/keystone-grid-radio-2026-11-25.mp3</link>
-      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-25/keystone-grid-radio-2026-11-25.mp3" length="40457656" type="audio/mpeg"/>
-      <itunes:title>Keystone Grid Radio — Wednesday, November 25, 2026</itunes:title>
-      <itunes:summary>Overnight, the Weather Service put a Wind Advisory on most of Maryland, including Cecil County. Thursday, Thanksgiving Day, gusts up to fifty-five miles an hour, on top of one to two inches of rain. Your holiday has a forecast, and it's not a quiet one. This is Keystone Grid Radio. It's Wednesday, November twenty-fifth, the day before Thanksgiving. I'm Brian. I'm Max. And I'm Lena. Good morning, everybody. Big travel day. Big everything day. Coming up, how the utilities are getting ready for that storm, some actual good news on Delaware gas bills, a small Cecil County river town hitting the…</itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>28:06</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
     </item>
