@@ -6,7 +6,7 @@
     <description>A short daily briefing on the Mid-Atlantic power grid, infrastructure, and the work of the Keystone family of companies.</description>
     <language>en-us</language>
     <copyright>© 2026 Keystone Grid Radio</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 05:29:34 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:51:55 -0500</lastBuildDate>
     <generator>Keystone Grid Radio publisher</generator>
     <ttl>60</ttl>
     <atom:link href="https://keystone-grid-radio.onrender.com/feed-d8f2a943c732509deb8d42087ca74280.xml" rel="self" type="application/rss+xml"/>
@@ -28,6 +28,20 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Keystone Grid Radio — Weekend Edition, Saturday, December 26, 2026</title>
+      <description>Russia hits Kyiv with missiles just an hour after the Christmas truce ends, storm outages linger across Maine, and Delaware's Public Advocate wants to throw out about ninety-six percent of Delmarva Power's rate request. This is Keystone Grid Radio. It's the Weekend Edition for Saturday, December twenty-sixth. I'm Brian. I'm Max. Day after Christmas, and I'm still working through the leftover cookies. And I'm Lena. Max, those were supposed to be for the whole studio.</description>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 -0500</pubDate>
+      <guid isPermaLink="false">kgr-weekend-2026-12-26</guid>
+      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-12-26/keystone-grid-radio-weekend-2026-12-26.mp3</link>
+      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/weekend-2026-12-26/keystone-grid-radio-weekend-2026-12-26.mp3" length="14331863" type="audio/mpeg"/>
+      <itunes:title>Keystone Grid Radio — Weekend Edition, Saturday, December 26, 2026</itunes:title>
+      <itunes:summary>Russia hits Kyiv with missiles just an hour after the Christmas truce ends, storm outages linger across Maine, and Delaware's Public Advocate wants to throw out about ninety-six percent of Delmarva Power's rate request. This is Keystone Grid Radio. It's the Weekend Edition for Saturday, December twenty-sixth. I'm Brian. I'm Max. Day after Christmas, and I'm still working through the leftover cookies. And I'm Lena. Max, those were supposed to be for the whole studio.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>9:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
+    </item>
     <item>
       <title>Keystone Grid Radio — Friday, December 25, 2026</title>
       <description>Christmas morning, and the big Christmas Eve storm has mostly moved on. As of three this morning, an independent outage tracker showed fewer than sixteen hundred B.G.E. customers without power, and just nineteen across all of Delmarva Power. That's a good Christmas present for a lot of families. And in Washington, the Energy Department has put out draft rules that could let it block foreign-made equipment from the bulk power grid. Utilities say the details will matter a lot.</description>
@@ -431,20 +445,6 @@
       <itunes:summary>Three inches of rain at B.W.I. The wettest Thanksgiving Day on record, going back to eighteen seventy-one. Wind gusts in the fifties right here in Cecil County. And last night, nearly half the county was sitting in the dark. This is Keystone Grid Radio. It's Friday, November twenty-seventh. I'm Brian. I'm Max. Hope everybody got their turkey cooked before the power went. And I'm Lena. And to every line crew and tree crew who spent Thanksgiving in a bucket truck instead of at the table, thank you.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>26:12</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
-    </item>
-    <item>
-      <title>Keystone Grid Radio — Thursday, November 26, 2026</title>
-      <description>Overnight, the Weather Service upgraded Cecil County from a Wind Advisory to a High Wind Warning. Gusts around sixty miles an hour, today, Thanksgiving Day. And up in New York, for the first time in its hundred-year history, the Macy's parade has been postponed. This is Keystone Grid Radio. It's Thursday, November twenty-sixth, Thanksgiving Day. I'm Brian. I'm Max. Happy Thanksgiving. And I'm Lena. Happy Thanksgiving, everybody. And if you're on the road or on a job this morning, thank you.</description>
-      <pubDate>Thu, 26 Nov 2026 05:30:00 -0500</pubDate>
-      <guid isPermaLink="false">kgr-2026-11-26</guid>
-      <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-26/keystone-grid-radio-2026-11-26.mp3</link>
-      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-11-26/keystone-grid-radio-2026-11-26.mp3" length="38067765" type="audio/mpeg"/>
-      <itunes:title>Keystone Grid Radio — Thursday, November 26, 2026</itunes:title>
-      <itunes:summary>Overnight, the Weather Service upgraded Cecil County from a Wind Advisory to a High Wind Warning. Gusts around sixty miles an hour, today, Thanksgiving Day. And up in New York, for the first time in its hundred-year history, the Macy's parade has been postponed. This is Keystone Grid Radio. It's Thursday, November twenty-sixth, Thanksgiving Day. I'm Brian. I'm Max. Happy Thanksgiving. And I'm Lena. Happy Thanksgiving, everybody. And if you're on the road or on a job this morning, thank you.</itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>26:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
     </item>
