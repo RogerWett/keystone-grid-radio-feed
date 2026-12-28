@@ -6,7 +6,7 @@
     <description>A short daily briefing on the Mid-Atlantic power grid, infrastructure, and the work of the Keystone family of companies.</description>
     <language>en-us</language>
     <copyright>© 2026 Keystone Grid Radio</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 05:36:48 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:03:00 -0500</lastBuildDate>
     <generator>Keystone Grid Radio publisher</generator>
     <ttl>60</ttl>
     <atom:link href="https://keystone-grid-radio.onrender.com/feed-d8f2a943c732509deb8d42087ca74280.xml" rel="self" type="application/rss+xml"/>
@@ -30,15 +30,15 @@
     </itunes:category>
     <item>
       <title>Keystone Grid Radio — Monday, December 28, 2026</title>
-      <description>The nor'easter is here. Rain has been falling on Elkton overnight, and today the wind picks up hard, with gusts that could reach the mid-fifties, on ground that's already soaked. And the National Weather Service says that's the combination that brings trees down onto power lines. A wind advisory runs from six this morning to six this evening, and a flood watch covers Cecil County through this evening. And stay with us for Combat Chronicles. The siege of Bastogne is ending, the snow is starting to melt, and a captured notebook has one word left in it: Marengo.</description>
+      <description>Breaking news on Keystone Grid Radio. Early this Monday morning, the United States struck Cuba. U.S. F-35 stealth fighter jets hit a Cuban military facility and naval shipyard in the Casablanca neighborhood of the Port of Havana, about ninety miles off Florida. President Trump calls it a precision strike to eliminate what he calls Cuba's offensive drone and missile program. Cuba's president, Miguel Diaz-Canel, calls it limited, but completely unjustified.</description>
       <pubDate>Mon, 28 Dec 2026 05:30:00 -0500</pubDate>
       <guid isPermaLink="false">kgr-2026-12-28</guid>
       <link>https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-28/keystone-grid-radio-2026-12-28.mp3</link>
-      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-28/keystone-grid-radio-2026-12-28.mp3" length="35562518" type="audio/mpeg"/>
+      <enclosure url="https://github.com/RogerWett/keystone-grid-radio-feed/releases/download/2026-12-28/keystone-grid-radio-2026-12-28.mp3" length="41794289" type="audio/mpeg"/>
       <itunes:title>Keystone Grid Radio — Monday, December 28, 2026</itunes:title>
-      <itunes:summary>The nor'easter is here. Rain has been falling on Elkton overnight, and today the wind picks up hard, with gusts that could reach the mid-fifties, on ground that's already soaked. And the National Weather Service says that's the combination that brings trees down onto power lines. A wind advisory runs from six this morning to six this evening, and a flood watch covers Cecil County through this evening. And stay with us for Combat Chronicles. The siege of Bastogne is ending, the snow is starting to melt, and a captured notebook has one word left in it: Marengo.</itunes:summary>
+      <itunes:summary>Breaking news on Keystone Grid Radio. Early this Monday morning, the United States struck Cuba. U.S. F-35 stealth fighter jets hit a Cuban military facility and naval shipyard in the Casablanca neighborhood of the Port of Havana, about ninety miles off Florida. President Trump calls it a precision strike to eliminate what he calls Cuba's offensive drone and missile program. Cuba's president, Miguel Diaz-Canel, calls it limited, but completely unjustified.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>24:42</itunes:duration>
+      <itunes:duration>29:01</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://keystone-grid-radio.onrender.com/cover.png"/>
     </item>
